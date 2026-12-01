@@ -2,29 +2,27 @@
 class Tailchase < Formula
   desc "Manage tailcat aliases, keys, and persistent connections"
   homepage "https://github.com/hongzio/tailchase"
-  version "0.1.0"
-
-  revision 1
+  version "0.1.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/hongzio/tailchase/releases/download/v0.1.0/tailchase_0.1.0_darwin_arm64.tar.gz"
-      sha256 "a01e41976b5e66aa4e110b677f0f69fc4fef9ad35b88a972e5173cbed37fdb93"
+      url "https://github.com/hongzio/tailchase/releases/download/v0.1.1/tailchase_0.1.1_darwin_arm64.tar.gz"
+      sha256 "b6a31339fe07f1d292cdb21284fabcafd8cbacd1d05b8b65efdbc6bea13af7ef"
     end
     on_intel do
-      url "https://github.com/hongzio/tailchase/releases/download/v0.1.0/tailchase_0.1.0_darwin_amd64.tar.gz"
-      sha256 "d426a122e05f2a7a3c255cd002d5e40eb3d96512e773731d071946b5f746b46f"
+      url "https://github.com/hongzio/tailchase/releases/download/v0.1.1/tailchase_0.1.1_darwin_amd64.tar.gz"
+      sha256 "c07c25282705be5ff6987bc2aaa4b25fb50c3de6e459eae6d4e7a971c86a8165"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/hongzio/tailchase/releases/download/v0.1.0/tailchase_0.1.0_linux_arm64.tar.gz"
-      sha256 "95cdcd1da1813ecc7f39a0ad5453ee16e6b0124e91b957da5be710c276f47d75"
+      url "https://github.com/hongzio/tailchase/releases/download/v0.1.1/tailchase_0.1.1_linux_arm64.tar.gz"
+      sha256 "68fdbba2128397119036065302939790700369fd9702bfa591b3a1da8ba0a4fd"
     end
     on_intel do
-      url "https://github.com/hongzio/tailchase/releases/download/v0.1.0/tailchase_0.1.0_linux_amd64.tar.gz"
-      sha256 "74ccc330175a72859ba4a43cf8213b37969e634d0cc96e3f768552e7a1eeb9df"
+      url "https://github.com/hongzio/tailchase/releases/download/v0.1.1/tailchase_0.1.1_linux_amd64.tar.gz"
+      sha256 "02d18e61d8b26560cd7e1cecb134a89c5415efdcd6db63a60ea437703ed00a0d"
     end
   end
 
