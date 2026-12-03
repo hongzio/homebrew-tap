@@ -1,10 +1,10 @@
 class Psps < Formula
   desc "Run Claude Code and Codex agents inside Apple container isolations"
   homepage "https://github.com/hongzio/psps"
-  url "https://github.com/hongzio/psps/releases/download/v0.10.0/psps-0.10.0-darwin-arm64.tar.gz"
+  url "https://github.com/hongzio/psps/releases/download/v0.10.1/psps-0.10.1-darwin-arm64.tar.gz"
   # Said outright: from the file name Homebrew would read the "64" of arm64.
-  version "0.10.0"
-  sha256 "8a7a32d3c523324d2d548208e7f6875a9726473bcbafc349959fbbfbd315403e"
+  version "0.10.1"
+  sha256 "47c9fd88eba411688a81ee41e56cf5c320f785fc7ba29e9e8f148c3d6d24e2da"
 
   # The release's own binary (scripts/release.sh), so no Go toolchain here:
   # pure Go, with the linux shim it puts in the isolations embedded. The
